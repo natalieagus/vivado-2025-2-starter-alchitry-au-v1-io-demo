@@ -1,0 +1,212 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Sun Feb  8 20:19:51 2026
+# Process ID         : 5499
+# Current directory  : /home/debian/Desktop/vivado-base-2025-2/vivado-base-2025-2.runs/impl_1
+# Command line       : vivado -log alchitry_top.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source alchitry_top.tcl -notrace
+# Log file           : /home/debian/Desktop/vivado-base-2025-2/vivado-base-2025-2.runs/impl_1/alchitry_top.vdi
+# Journal file       : /home/debian/Desktop/vivado-base-2025-2/vivado-base-2025-2.runs/impl_1/vivado.jou
+# Running On         : debian
+# Platform           : Debian
+# Operating System   : Debian GNU/Linux 12 (bookworm)
+# Processor Detail   : VirtualApple @ 2.50GHz
+# CPU Frequency      : 2502.057 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 4
+# Host memory        : 10425 MB
+# Swap memory        : 27917 MB
+# Total Virtual      : 38342 MB
+# Available Virtual  : 34713 MB
+#-----------------------------------------------------------
+source alchitry_top.tcl -notrace
+Command: link_design -top alchitry_top -part xc7a35tftg256-1
+Design is defaulting to srcset: sources_1
+Design is defaulting to constrset: constrs_1
+INFO: [Device 21-403] Loading part xc7a35tftg256-1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2684.910 ; gain = 0.074 ; free physical = 2049 ; free virtual = 32269
+INFO: [Netlist 29-17] Analyzing 12 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2025.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [/home/debian/Desktop/vivado-base-2025-2/vivado-base-2025-2.srcs/constrs_1/imports/constraint/alchitry.xdc]
+INFO: [Timing 38-35] Done setting XDC timing constraints. [/home/debian/Desktop/vivado-base-2025-2/vivado-base-2025-2.srcs/constrs_1/imports/constraint/alchitry.xdc:5]
+get_clocks: Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 3403.164 ; gain = 552.371 ; free physical = 1462 ; free virtual = 31702
+Finished Parsing XDC File [/home/debian/Desktop/vivado-base-2025-2/vivado-base-2025-2.srcs/constrs_1/imports/constraint/alchitry.xdc]
+Parsing XDC File [/home/debian/Desktop/vivado-base-2025-2/vivado-base-2025-2.srcs/constrs_1/imports/constraint/au_props.xdc]
+Finished Parsing XDC File [/home/debian/Desktop/vivado-base-2025-2/vivado-base-2025-2.srcs/constrs_1/imports/constraint/au_props.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3403.164 ; gain = 0.000 ; free physical = 1466 ; free virtual = 31705
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+8 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+link_design completed successfully
+link_design: Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 3403.164 ; gain = 940.863 ; free physical = 1455 ; free virtual = 31694
+Command: opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7a35t'
+Running DRC as a precondition to command opt_design
+
+Starting DRC Task
+INFO: [DRC 23-27] Running DRC with 8 threads
+INFO: [Project 1-461] DRC finished with 0 Errors
+INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.66 . Memory (MB): peak = 3403.164 ; gain = 0.000 ; free physical = 1443 ; free virtual = 31683
+
+Starting Cache Timing Information Task
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Ending Cache Timing Information Task | Checksum: 27276d3c3
+
+Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.04 . Memory (MB): peak = 3403.164 ; gain = 0.000 ; free physical = 1430 ; free virtual = 31670
+
+Starting Logic Optimization Task
+
+Phase 1 Initialization
+
+Phase 1.1 Core Generation And Design Setup
+Phase 1.1 Core Generation And Design Setup | Checksum: 27276d3c3
+
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3713.770 ; gain = 0.016 ; free physical = 1048 ; free virtual = 31289
+
+Phase 1.2 Setup Constraints And Sort Netlist
+Phase 1.2 Setup Constraints And Sort Netlist | Checksum: 27276d3c3
+
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3713.793 ; gain = 0.039 ; free physical = 1048 ; free virtual = 31289
+Phase 1 Initialization | Checksum: 27276d3c3
+
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3713.793 ; gain = 0.039 ; free physical = 1048 ; free virtual = 31289
+
+Phase 2 Timer Update And Timing Data Collection
+
+Phase 2.1 Detect if minReqCache needed
+Phase 2.1 Detect if minReqCache needed | Checksum: 27276d3c3
+
+Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3713.824 ; gain = 0.070 ; free physical = 1044 ; free virtual = 31285
+
+Phase 2.2 Timer Update
+Phase 2.2 Timer Update | Checksum: 27276d3c3
+
+Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.07 . Memory (MB): peak = 3714.191 ; gain = 0.438 ; free physical = 1043 ; free virtual = 31284
+
+Phase 2.3 Timing Data Collection
+Phase 2.3 Timing Data Collection | Checksum: 27276d3c3
+
+Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.07 . Memory (MB): peak = 3714.195 ; gain = 0.441 ; free physical = 1043 ; free virtual = 31284
+Phase 2 Timer Update And Timing Data Collection | Checksum: 27276d3c3
+
+Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.07 . Memory (MB): peak = 3714.199 ; gain = 0.445 ; free physical = 1043 ; free virtual = 31284
+
+Phase 3 Retarget
+INFO: [Opt 31-1851] Number of loadless carry chains removed were: 0
+INFO: [Opt 31-1834] Total Chains To Be Transformed Were: 0 AND Number of Transformed insts Created are: 0
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Opt 31-49] Retargeted 0 cell(s).
+Phase 3 Retarget | Checksum: 27276d3c3
+
+Time (s): cpu = 00:00:00.07 ; elapsed = 00:00:00.09 . Memory (MB): peak = 3714.344 ; gain = 0.590 ; free physical = 1043 ; free virtual = 31284
+Retarget | Checksum: 27276d3c3
+INFO: [Opt 31-389] Phase Retarget created 0 cells and removed 0 cells
+
+Phase 4 Constant propagation
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Phase 4 Constant propagation | Checksum: 27276d3c3
+
+Time (s): cpu = 00:00:00.08 ; elapsed = 00:00:00.09 . Memory (MB): peak = 3714.383 ; gain = 0.629 ; free physical = 1043 ; free virtual = 31284
+Constant propagation | Checksum: 27276d3c3
+INFO: [Opt 31-389] Phase Constant propagation created 0 cells and removed 0 cells
+
+Phase 5 Sweep
+INFO: [Constraints 18-11670] Building netlist checker database with flags, 0x8
+Done building netlist checker database: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3714.570 ; gain = 0.004 ; free physical = 1043 ; free virtual = 31284
+Phase 5 Sweep | Checksum: 28d0e50d8
+
+Time (s): cpu = 00:00:00.1 ; elapsed = 00:00:00.11 . Memory (MB): peak = 3714.613 ; gain = 0.859 ; free physical = 1043 ; free virtual = 31284
+Sweep | Checksum: 28d0e50d8
+INFO: [Opt 31-389] Phase Sweep created 0 cells and removed 0 cells
+
+Phase 6 BUFG optimization
+Phase 6 BUFG optimization | Checksum: 28d0e50d8
+
+Time (s): cpu = 00:00:00.12 ; elapsed = 00:00:00.14 . Memory (MB): peak = 3747.000 ; gain = 33.246 ; free physical = 1042 ; free virtual = 31283
+BUFG optimization | Checksum: 28d0e50d8
+INFO: [Opt 31-662] Phase BUFG optimization created 0 cells of which 0 are BUFGs and removed 0 cells.
+
+Phase 7 Shift Register Optimization
+INFO: [Opt 31-1064] SRL Remap converted 0 SRLs to 0 registers and converted 0 registers of register chains to 0 SRLs
+Phase 7 Shift Register Optimization | Checksum: 28d0e50d8
+
+Time (s): cpu = 00:00:00.12 ; elapsed = 00:00:00.14 . Memory (MB): peak = 3747.031 ; gain = 33.277 ; free physical = 1042 ; free virtual = 31283
+Shift Register Optimization | Checksum: 28d0e50d8
+INFO: [Opt 31-389] Phase Shift Register Optimization created 0 cells and removed 0 cells
+
+Phase 8 Post Processing Netlist
+Phase 8 Post Processing Netlist | Checksum: 28d0e50d8
+
+Time (s): cpu = 00:00:00.12 ; elapsed = 00:00:00.15 . Memory (MB): peak = 3747.051 ; gain = 33.297 ; free physical = 1042 ; free virtual = 31283
+Post Processing Netlist | Checksum: 28d0e50d8
+INFO: [Opt 31-389] Phase Post Processing Netlist created 0 cells and removed 0 cells
+
+Phase 9 Finalization
+
+Phase 9.1 Finalizing Design Cores and Updating Shapes
+Phase 9.1 Finalizing Design Cores and Updating Shapes | Checksum: 26be6ab70
+
+Time (s): cpu = 00:00:00.13 ; elapsed = 00:00:00.16 . Memory (MB): peak = 3747.090 ; gain = 33.336 ; free physical = 1042 ; free virtual = 31283
+
+Phase 9.2 Verifying Netlist Connectivity
+
+Starting Connectivity Check Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3747.133 ; gain = 0.039 ; free physical = 1042 ; free virtual = 31283
+Phase 9.2 Verifying Netlist Connectivity | Checksum: 26be6ab70
+
+Time (s): cpu = 00:00:00.14 ; elapsed = 00:00:00.16 . Memory (MB): peak = 3747.133 ; gain = 33.379 ; free physical = 1042 ; free virtual = 31283
+Phase 9 Finalization | Checksum: 26be6ab70
+
+Time (s): cpu = 00:00:00.14 ; elapsed = 00:00:00.16 . Memory (MB): peak = 3747.133 ; gain = 33.379 ; free physical = 1042 ; free virtual = 31283
+Opt_design Change Summary
+=========================
+
+
+-------------------------------------------------------------------------------------------------------------------------
+|  Phase                        |  #Cells created  |  #Cells Removed  |  #Constrained objects preventing optimizations  |
+-------------------------------------------------------------------------------------------------------------------------
+|  Retarget                     |               0  |               0  |                                              0  |
+|  Constant propagation         |               0  |               0  |                                              0  |
+|  Sweep                        |               0  |               0  |                                              0  |
+|  BUFG optimization            |               0  |               0  |                                              0  |
+|  Shift Register Optimization  |               0  |               0  |                                              0  |
+|  Post Processing Netlist      |               0  |               0  |                                              0  |
+-------------------------------------------------------------------------------------------------------------------------
+
+
+Ending Logic Optimization Task | Checksum: 26be6ab70
+
+Time (s): cpu = 00:00:00.14 ; elapsed = 00:00:00.16 . Memory (MB): peak = 3747.148 ; gain = 33.395 ; free physical = 1042 ; free virtual = 31283
+
+Starting Power Optimization Task
+INFO: [Pwropt 34-132] Skipping clock gating for clocks with a period < 2.00 ns.
+Ending Power Optimization Task | Checksum: 26be6ab70
+
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3747.227 ; gain = 0.043 ; free physical = 1051 ; free virtual = 31292
+
+Starting Final Cleanup Task
+Ending Final Cleanup Task | Checksum: 26be6ab70
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3747.227 ; gain = 0.000 ; free physical = 1051 ; free virtual = 31292
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3747.246 ; gain = 0.000 ; free physical = 1051 ; free virtual = 31292
+INFO: [Common 17-83] Releasing license: Implementation
+28 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+opt_design completed successfully
+INFO: [Vivado 12-24828] Executing command : report_drc -file alchitry_top_drc_opted.rpt -pb alchitry_top_drc_opted.pb -rpx alchitry_top_drc_opted.rpx
+Command: report_drc -file alchitry_top_drc_opted.rpt -pb alchitry_top_drc_opted.pb -rpx alchitry_top_drc_opted.rpx
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/debian/Xilinx/2025.2/data/ip'.
+INFO: [DRC 23-27] Running DRC with 8 threads
+INFO: [Vivado_Tcl 2-168] The results of DRC are in file /home/debian/Desktop/vivado-base-2025-2/vivado-base-2025-2.runs/impl_1/alchitry_top_drc_opted.rpt.
+report_drc completed successfully
